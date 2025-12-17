@@ -1,0 +1,328 @@
+.deal-dashboard {
+  font-family: "Atkinson Hyperlegible Next", serif;
+  background: #f4f6f9;
+  padding: 1rem;
+}
+.de {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.stats-container1 {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  gap: 0rem;
+}
+.stat-box1 {
+  flex: 1;
+  background: #338581;
+  padding: 2.6rem;
+  margin: 1rem;
+  display: flex;
+  align-items: right;
+  box-shadow: 0rem 0.125rem 0.625rem rgba(0, 0, 0, 0.1);
+  min-width: 10rem;
+  border-radius: 3rem;
+}
+.stat-box1 i {
+  font-size: 1.5rem;
+  margin-right: 0.93rem;
+}
+
+.stat-box1 h2 {
+  margin: 1.5rem 1.875rem 0rem;
+  font-size: 1.875rem;
+  color: white;
+}
+
+.stat-box1 p {
+  margin: 0;
+  font-size: 1.4rem;
+  color: white;
+}
+
+.deals-by-stage,
+.leads-container {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0rem 0.125rem 0.3125rem rgba(0, 0, 0, 0.1);
+  padding: 2.2rem 6.3rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.dashboard-container {
+  padding: 1rem;
+  background-color: #c69d5f;
+  margin-top: 1rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.dashboard-title {
+  margin-bottom: 0.1rem;
+  color: #4e3e27;
+  font-family: "Atkinson Hyperlegible Next", serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.deals-table {
+  background: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0rem 0.125rem 0.3125rem rgba(0, 0, 0, 0.1);
+  margin: 1.4rem;
+  width: 75rem;
+  margin-left: 1rem;
+}
+
+.deals-table h4 {
+  font-size: 1.125rem;
+  margin-bottom: 0.625rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.625rem;
+  border-bottom: 0.0625rem solid #ddd;
+  text-align: left;
+}
+
+.status-won {
+  color: #338581;
+  font-weight: bold;
+}
+
+.status-lost {
+  color: #c69d5f;
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-btn {
+  padding: 0.5rem 0.75rem;
+  background: #338581;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.25rem;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  border: 0.0625rem solid #ddd;
+  border-radius: 0.25rem;
+  min-width: 9.375rem;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content div {
+  padding: 0.625rem;
+  cursor: pointer;
+}
+
+.dropdown-content div:hover {
+  background-color: #f1f1f1;
+}
+.chart {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.chart-container {
+  width: 100%;
+  max-width: 33.2rem;
+  background: white;
+  padding: 0.7rem;
+  border-radius: 0.625rem;
+  box-shadow: 0rem 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+  margin-left: 2.7rem;
+  margin-bottom: 2.4rem;
+}
+
+.apexcharts-tooltip {
+  font-size: 0.875rem !important;
+}
+.deals {
+  background: white;
+}
+
+.dropdowns {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border-radius: 0.3125rem;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  box-shadow: 0rem 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  border-radius: 0.3125rem;
+  min-width: 9.375rem;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content div {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.dropdown-content div:hover {
+  background-color: #f5f5f5;
+}
+.chart-container1 {
+  width: 100%;
+  max-width: 36rem;
+  margin: auto;
+  padding: 0.3rem;
+  background-color: white;
+  box-shadow: 0rem 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  height: 23.5rem;
+  margin-left: 2rem;
+}
+
+.apexcharts-bar-series path {
+  stroke-width: 0;
+}
+
+.apexcharts-tooltip {
+  font-size: 0.875rem !important;
+}
+
+.apexcharts-xaxis text,
+.apexcharts-yaxis text {
+  font-size: 0.875rem !important;
+  fill: #333;
+}
+
+.apexcharts-grid line {
+  stroke: #e0e0e0;
+}
+
+.deals-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  padding: 0.625rem;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+  margin-top: 0rem;
+  margin-left: 1.6rem;
+  margin-right: 1.6rem;
+}
+
+.deals-title {
+  font-size: 1.125rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  margin-right: 0.5rem;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-btn {
+  background: #338581;
+  border: 0.0625rem solid #d63;
+  padding: 0.375rem 0.75rem;
+  cursor: pointer;
+  border-radius: 0.3125rem;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: white;
+  border: 0.0625rem solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 0.3125rem;
+  width: 9.375rem;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu div {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.dropdown-menu div:hover {
+  background: #f1f1f1;
+}
+.chart-container3 {
+  margin-top: 1rem;
+  background: white;
+  padding: 6rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+  margin: 2rem;
+}

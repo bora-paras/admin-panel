@@ -1,0 +1,238 @@
+/* Default light mode */
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+/* App container */
+.app.light-app {
+  background: #fff;
+  color: #000;
+}
+
+.app.dark-app {
+  background: #121212;
+  color: #fff;
+}
+
+/* Header styles */
+.header {
+  background: #d5a865;
+  color: #4e3e27;
+}
+
+.header.dark {
+  background: #369691;
+  color: #f4f4f4;
+}
+
+/* Sidebar styles */
+.sidebar {
+  background: #276562;
+  color: #c69d5f;
+}
+
+.dark-app .sidebar {
+  background: #308f8b !important;
+  color: #f4f4f4;
+}
+
+/* Cards and Dashboard */
+.dashboard {
+  background-color: white;
+  color: black;
+}
+
+.dashboard.dark {
+  background-color: #000000 !important;
+  color: white !important;
+}
+
+/* .dark-app .dashboard, 
+.dark-mode .dashboard {
+  background-color: black !important;
+  color: white !important;
+} */
+
+.card {
+  background: #338581;
+  color: white;
+}
+
+.dark-app .card {
+  background: #c69d5f;
+  color: #0a0a0a;
+}
+
+.dark-app .card h3 {
+  color: black;
+}
+
+.dark-app .card p {
+  color: #000;
+}
+
+/* Table */
+.lead-details-table {
+  background: white;
+  color: black;
+}
+
+.dark-app .lead-details-table {
+  background: #222;
+  color: white;
+}
+
+/* body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body {
+  background-color: white;
+  color: rgb(24, 10, 10);;
+} */
+
+/* body.dark-mode {
+  background-color: #121212;
+  color: black;
+} */
+
+h3 {
+  color: black; /* Keep h3 black in both modes */
+}
+
+.app-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #343a40;
+  color: white;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: background-color 0.5s ease;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* header {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  transition: background-color 0.5s ease;
+} */
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  transition: background-color 0.5s ease;
+  flex-direction: column;
+}
+
+body.dark-mode .main-content {
+  background-color: #1e1e1e;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  transition: background-color 0.5s ease;
+}
+
+body.dark-mode footer {
+  background-color: #000;
+}
+
+@media (max-width: 2170px) {
+  .dashboard-content {
+    margin-left: 260px;
+  }
+}
+
+@media (max-width: 1900px) {
+  .dashboard-content {
+    margin-left: 240px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .sidebar {
+    width: 220px;
+  }
+  .dashboard-content {
+    margin-left: 230px;
+  }
+}
+
+@media (max-width: 1225px) {
+  .sidebar {
+    width: 200px;
+  }
+  .dashboard-content {
+    margin-left: 210px;
+  }
+}
+
+@media (max-width: 1076px) {
+  .sidebar {
+    width: 180px;
+  }
+  .dashboard-content {
+    margin-left: 190px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100px;
+  }
+  .dashboard-content {
+    margin-left: 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .dashboard-content {
+    margin-left: 0;
+  }
+  .header {
+    flex-direction: column;
+    text-align: center;
+    margin-left: -50px;
+  }
+}
+
+@media (max-width: 300px) {
+  .header {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

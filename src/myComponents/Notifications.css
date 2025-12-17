@@ -1,0 +1,102 @@
+.notifications-container {
+  background: white;
+  border-radius: 0.625rem;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  padding: 0.9375rem;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+.notifications-container h2 {
+  text-align: left;
+}
+
+.viewall h2 {
+  color: #276562;
+  text-align: left;
+}
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.notifications-header a {
+  text-decoration: none;
+  color: #276562;
+  font-size: 0.875rem;
+}
+
+.notifications-tabs {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 0.625rem;
+  border-bottom: 0.125rem solid #ddd;
+}
+
+.notifications-tabs span {
+  margin-right: 64rem;
+  padding-bottom: 0.3125rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.notifications-tabs .active {
+  font-weight: bold;
+  border-bottom: 0.125rem solid black;
+}
+
+.notifications-list {
+  margin-top: 0.625rem;
+}
+
+.notification-item {
+  display: flex;
+  padding: 0.625rem 0;
+  border-bottom: 0.0625rem solid #ddd;
+}
+
+.avatar1 {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  margin-right: 0.625rem;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content p {
+
+  font-size: 0.875rem;
+}
+
+.notification-content .message {
+  background: #f1f1f1;
+  padding: 0.3125rem;
+  border-radius: 0.3125rem;
+  margin-top: 0.3125rem;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: gray;
+}
+
+.notifications-footer {
+  text-align: center;
+  padding: 0.625rem 0;
+}
+
+
+.notification-detail button {
+  background: #ca9e5f;
+  border: none;
+  font-size: 0.875rem;
+  cursor: pointer;
+  margin-bottom: 0.625rem;
+  width: 5rem;
+}

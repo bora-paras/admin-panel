@@ -1,0 +1,173 @@
+.mail-container {
+  margin: 1.25rem auto;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ca9e5f;
+  color: white;
+  padding: 1rem;
+  border-radius: 0.3125rem;
+}
+
+.compose-btn {
+  background: #276562;
+  color:white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  width: 8rem;
+  margin-left: 66rem;
+}
+
+.compose-btn:hover {
+  background: lightgray;
+}
+
+.mail-body {
+  display: flex;
+  margin-top: 0.9375rem;
+  height: 100vh;
+}
+
+.inbox {
+  width: 20%;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 0.3125rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.inbox h2 {
+  text-align: center;
+  margin-bottom: 0.625rem;
+}
+.sent{
+  width: 14.6rem;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 0.3125rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.sent h2 {
+  text-align: center;
+  margin-bottom: 0.625rem;
+}
+
+.email-preview {
+  padding: 0.625rem;
+  border-bottom: 0.0625rem solid #ddd;
+  cursor: pointer;
+}
+
+.email-preview.unread {
+  font-weight: bold;
+}
+
+.email-preview.read {
+  background: #f1f1f1;
+}
+
+.email-preview:hover {
+  background: lightgray;
+}
+
+.sender {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.email-content {
+  width: 74%;
+  margin-left: 1%;
+  background: white;
+  padding: 0.9375rem;
+  border-radius: 0.3125rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.email-content h2 {
+  margin-bottom: 0.3125rem;
+  color:#276562;
+  margin-right: 37.5rem;
+}
+
+.email-content button {
+  margin-top: 0.625rem;
+  background: #ca9e5f;
+  color: white;
+  border: none;
+  padding: 0.625rem 0.9375rem;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+  width: 5rem;
+}
+
+.compose-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 1.25rem;
+  width: 25rem;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
+  border-radius: 0.3125rem;
+}
+
+.compose-modal h2 {
+  margin-bottom: 0.625rem;
+}
+
+.compose-modal input,
+.compose-modal textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.625rem;
+  border: 0.0625rem solid #ccc;
+  border-radius: 0.25rem;
+}
+
+.compose-modal textarea {
+  height: 6.25rem;
+}
+
+.compose-modal button {
+  width: 48%;
+  padding: 0.625rem;
+  margin-top: 0.625rem;
+  border: none;
+  border-radius: 0.3125rem;
+  cursor: pointer;
+}
+
+.compose-modal button:first-child {
+  background: #276562;
+  color: white;
+}
+
+.compose-modal button.cancel {
+  background: #d5a865;
+  color: white;
+}
+
+.compose-modal button:hover {
+  opacity: 0.8;
+}
+.email-content h1{
+  color:#276562;
+}
+
+.email-content h3{
+  color:black;
+}

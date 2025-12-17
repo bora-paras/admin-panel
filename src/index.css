@@ -1,0 +1,13 @@
+.layout {
+  display: flex;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 250px; /* Adjust based on Sidebar width */
+}
+
+.page-content {
+  margin-top: 20px;
+}

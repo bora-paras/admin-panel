@@ -1,0 +1,235 @@
+// import React, { useState, useEffect } from 'react';
+// import './Header.css';
+// import { Search, Bell, User, Sun, Moon, MailWarning } from 'lucide-react';
+// import Logo from './images/logo-removebg-preview.png';
+
+// const ProfileMenu = () => {
+//   const [isOpen, setIsOpen] = useState(false);
+
+//   const handleToggle = (e) => {
+//     e.stopPropagation();
+//     setIsOpen((prev) => !prev);
+//   };
+
+//   useEffect(() => {
+//     const handleClickOutside = (e) => {
+//       if (!e.target.closest('.profile-menu')) {
+//         setIsOpen(false);
+//       }
+//     };
+
+//     document.addEventListener('click', handleClickOutside);
+//     return () => {
+//       document.removeEventListener('click', handleClickOutside);
+//     };
+//   }, []);
+
+//   return (
+//     <div className="profile-menu">
+//       <button className="icon-button" onClick={handleToggle}>
+//         <User size={24} />
+//       </button>
+//       <ul className={`profile-dropdown ${isOpen ? 'open' : ''}`}>
+//         <li><a href="/dashboard">Dashboard</a></li>
+//         <li><a href="/profile">My Profile</a></li>
+//         <li><a href="/logout">Logout</a></li>
+//       </ul>
+//     </div>
+//   );
+// };
+
+// //   return (
+// //     <header className="header">
+// //       <div className="header-left">
+// //         <img src={Logo} alt="Rama Care" />
+// //       </div>
+// //       <div className="header-right">
+// //         <div className="search-bar">
+// //           <Search size={20} />
+// //           <input type="text" placeholder="Search..." />
+// //         </div>
+// //         <button className="icon-button">
+// //           <Moon size={24} /> : <Sun size={24} />
+// //         </button>
+// //         <button className="icon-button">
+// //           <MailWarning size={24} />
+// //         </button>
+// //         <button className="icon-button">
+// //           <Bell size={24} />
+// //         </button>
+// //         <ProfileMenu />
+// //       </div>
+// //     </header>
+// //   );
+// // };
+
+// export default Header;
+
+
+// CSS
+
+// .profile-menu {
+//   position: relative;
+//   transition: background-color 0.3s, color 0.3s;
+//   border-radius: 4px;
+// }
+
+// .profile-menu.light-mode {
+//   background-color: #f4f4f4;
+//   color: #333;
+// }
+
+// .profile-menu.dark-mode {
+//   background-color: #1e1e1e;
+//   color: #f4f4f4;
+// }
+
+// .header {
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: center;
+//   padding: 15px 20px;
+//   background: #276562;
+//   color: white;
+//   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+//   z-index: 9;
+//   transition: background-color 0.5s ease, color 0.5s ease;
+// }
+
+// .header-left {
+//   max-width: 8%;
+// }
+
+// .header-left img {
+//   width: 100%;
+//   height: auto;
+//   object-fit: contain;
+// }
+
+// .logo {
+//   font-size: 24px;
+//   font-weight: bold;
+//   color: #ecf0f1;
+// }
+
+// .nav {
+//   display: flex;
+//   gap: 20px;
+//   margin-left: 20px;
+// }
+
+// .nav-link {
+//   color: #ecf0f1;
+//   text-decoration: none;
+//   font-weight: 500;
+//   transition: color 0.3s;
+// }
+
+// .nav-link:hover {
+//   color: #1abc9c;
+// }
+
+// .header-right {
+//   display: flex;
+//   align-items: center;
+//   gap: 15px;
+// }
+
+// .search-bar {
+//   display: flex;
+//   align-items: center;
+//   background: #34495e;
+//   border-radius: 5px;
+//   padding: 5px 10px;
+//   color: #ecf0f1;
+// }
+
+// .search-bar input {
+//   background: none;
+//   border: none;
+//   outline: none;
+//   color: #ecf0f1;
+//   margin-left: 8px;
+// }
+
+// .search-bar input::placeholder {
+//   color: #95a5a6;
+// }
+
+// .icon-button {
+//   background: none;
+//   border: none;
+//   color: #ecf0f1;
+//   cursor: pointer;
+//   padding: 8px;
+//   border-radius: 50%;
+//   transition: background 0.2s ease, color 0.3s;
+// }
+
+// .icon-button:hover {
+//   background: rgba(0, 0, 0, 0.1);
+//   color: #1abc9c;
+// }
+
+// .profile-menu {
+//   position: relative;
+//   display: inline-block;
+// }
+
+// .profile-dropdown {
+//   position: absolute;
+//   top: 100%;
+//   right: 0;
+//   background-color: white;
+//   border: 1px solid #ddd;
+//   border-radius: 8px;
+//   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+//   list-style: none;
+//   transform-origin: top;
+//   transform: scaleY(0);
+//   transition: transform 0.2s ease, opacity 0.2s ease;
+//   opacity: 0;
+//   z-index: 10;
+//   min-width: 150px;
+//   pointer-events: none;
+// }
+
+// .profile-dropdown.open {
+//   transform: scaleY(1);
+//   opacity: 1;
+//   pointer-events: auto;
+// }
+
+// .profile-dropdown li {
+//   padding: 10px 16px;
+//   cursor: pointer;
+//   transition: background 0.2s ease;
+//   font-weight: 500;
+// }
+
+// .profile-dropdown li:hover {
+//   background-color: #f4f4f4;
+// }
+
+// .profile-dropdown a {
+//   text-decoration: none;
+//   display: block;
+//   color: inherit;
+//   transition: color 0.3s ease;
+// }
+
+// .profile-dropdown a[href="/dashboard"] {
+//   color: orange;
+// }
+
+// .profile-dropdown a[href="/profile"] {
+//   color: #276562;
+// }
+
+// .profile-dropdown a[href="/logout"] {
+//   color: teal;
+// }
+
+// .profile-dropdown a:hover {
+//   color: #1abc9c;
+// }
